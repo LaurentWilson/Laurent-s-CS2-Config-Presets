@@ -26,7 +26,7 @@
 
 ### Github Release
 
-[Releases](https://github.com/LaurentWilson/Customer-CS2-cfg-Presets/releases)
+[Releases](https://github.com/LaurentWilson/Laurent-s-CS2-Config-Presets/releases/tag/v0.1.0)
 
 ## 用法
 
@@ -37,4 +37,5 @@ CS2 CFG 放在游戏目录 `game\csgo\cfg`，如：
 ```
 ...steamapps\common\Counter-Strike Global Offensive\game\csgo\cfg
 ```
+
 
